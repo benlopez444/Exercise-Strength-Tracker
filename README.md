@@ -27,7 +27,7 @@ Percentage Change = ((New Volume - Old Volume) / Old Volume) × 100
 ## Stack
 Java ArrayLists, Java IO, Java Scanner, BufferedReader and PrintWriter
 ## Diagram
-![photo](Screenshot 2026-11-29 203136.png)
+![Diagram](Screenshot%202026-11-29%20203136.png)
 ## Instructions
 gonna put more here.
 ## Roadmap
