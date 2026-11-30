@@ -98,4 +98,4 @@ The workout will be saved in workouts.csv, so it can be loaded the next time you
 
 ✓ Test the application with different inputs and edge cases.
 ## Video Demo
-link to video
+[link to video](https://www.youtube.com/watch?v=qz2hzbRfM1c)
