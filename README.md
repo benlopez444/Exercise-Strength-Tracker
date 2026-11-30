@@ -29,7 +29,57 @@ Java ArrayLists, Java IO, Java Scanner, BufferedReader and PrintWriter
 ## Diagram
 ![Diagram](Screenshot%202026-11-29%20203136.png)
 ## Instructions
-gonna put more here.
+Follow these steps to run the project on your computer.
+
+### Install Java
+
+Download and install JDK 17 or newer.
+
+To check that Java is installed, open your terminal and type:
+
+java -version
+javac -version
+
+### Download the Project
+
+Clone the GitHub repository:
+
+git clone YOUR_GITHUB_REPOSITORY_URL
+
+Go into the project folder:
+
+cd ExerciseStrengthTracker
+
+### Compile the Files
+
+Run this command to compile the Java files:
+
+javac *.java
+
+### Run the Program
+
+Start the program with:
+
+java Main
+
+The menu will appear in your terminal, and you can start tracking your workouts.
+
+### Example Run
+
+Example Input:
+
+Enter option: 1
+Enter Exercise Name: Bench Press
+Enter Exercise Date: 11/24/2026
+Enter Exercise Sets: 3
+Enter Exercise Reps: 8
+Enter Exercise Weight: 135
+
+Example Output:
+
+Exercise Successfully Added!
+
+The workout will be saved in workouts.csv, so it can be loaded the next time you open the program.
 ## Roadmap
 
 ✓ Set up the Java project and create the initial file structure.
