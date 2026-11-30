@@ -44,7 +44,7 @@ javac -version
 
 Clone the GitHub repository:
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone Exercise-Strength-Tracker
 
 Go into the project folder:
 
