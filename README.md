@@ -50,11 +50,7 @@ Go into the project folder:
 
 cd ExerciseStrengthTracker
 
-### Compile the Files
-
-Run this command to compile the Java files:
-
-javac *.java
+cd src
 
 ### Run the Program
 
