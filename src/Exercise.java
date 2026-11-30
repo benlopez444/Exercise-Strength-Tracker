@@ -1,4 +1,5 @@
 import java.util.ArrayList;
+//Exercise contains entries
 public class Exercise {
     private String name;
     private ArrayList<Entry> entries;

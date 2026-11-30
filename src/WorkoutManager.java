@@ -14,7 +14,7 @@ public class WorkoutManager {
     public void addExercise(Exercise e){
         exercises.add(e);
     }
-
+    //return exercise matched to name
     public Exercise getExercise(String name){
         for(int i = 0; i < this.exercises.size(); i++){
             if(name.equals(this.exercises.get(i).getName())){
@@ -23,6 +23,7 @@ public class WorkoutManager {
         }
         return null;
     }
+    //saves all workouts to the csv file at the end of the session, overwrites csv file as well
     public void saveWorkouts(){
         try(PrintWriter pw = new PrintWriter("workouts.csv")){
             pw.println("name,date,sets,reps,weight");
@@ -35,6 +36,7 @@ public class WorkoutManager {
             System.out.println("Error Saving Workouts!");
         }
     }
+    //loads workouts from csv file into the respective Exercises and entries
     public void loadWorkouts(){
         try(BufferedReader br = new BufferedReader(new FileReader("workouts.csv"))){
             br.readLine();

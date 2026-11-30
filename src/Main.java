@@ -11,6 +11,7 @@ public class Main{
             int opt = scan.nextInt();
             scan.nextLine();
             if(opt == 1){
+                //Creates a new exercise and adds one entry to it
                 System.out.println("Enter Exercise Name:");
                 String name = scan.nextLine();
                 System.out.println("Enter Exercise Date:");
@@ -32,6 +33,7 @@ public class Main{
                 wm.saveWorkouts();
                 System.out.println("Exercise Added Successfully");
             } else if(opt == 2){
+                //adds an entry to an existing exercise
                 System.out.println("Enter Exercise Name:");
                 String name = scan.nextLine();
                 if(wm.getExercise(name) == null){
@@ -54,6 +56,7 @@ public class Main{
                 wm.getExercise(name).add(e);
                 wm.saveWorkouts();
             } else if(opt == 3){
+                //displays all entries for the chosen exercise
                 System.out.println("Enter Exercise Name:");
                 String name = scan.nextLine();
                 if(wm.getExercise(name) == null){
@@ -62,6 +65,7 @@ public class Main{
                 }
                 System.out.println(wm.getExercise(name).toString());
             } else if(opt == 4){
+                //user selects two entries of an exercise and receives an improvement percentage based on volume
                 System.out.println("Enter Exercise Name:");
                 String name = scan.nextLine();
                 if(wm.getExercise(name) == null){
@@ -95,6 +99,7 @@ public class Main{
                 String improve = String.format("%.2f", imp);
                 System.out.println("Improvement Percentage: " + improve + "%");
             } else if(opt == 5){
+                //exits program, saves workouts for good measure
                 System.out.println("Goodbye!");
                 wm.saveWorkouts();
                 return;

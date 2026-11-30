@@ -29,6 +29,7 @@ public class Entry {
     public String toString(){
         return "Date: " + date + " | " + reps + " reps | " + sets + " sets | " + weight + " lbs";
     }
+    //this formats the entry to the format I chose for the csv file
     public String csvString(){
         return date + "," +  sets + "," + reps + "," + weight;
     }
